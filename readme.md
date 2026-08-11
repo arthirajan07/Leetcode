@@ -267,3 +267,21 @@ Problem Explanation :
 4. Convert the result back into binary using bin().
 5. Use [2:] to remove the 0b prefix.
 6. Return the final binary string.
+-------------------------------------------------------------------------------------------
+# Day 19 - Remove Element
+Problem description :
+Given an integer array nums and an integer val, remove all occurrences of val in nums in-place. The order of the elements may be changed. Then return the number of elements in nums which are not equal to val.
+
+Consider the number of elements in nums which are not equal to val be k, to get accepted, you need to do the following things:
+
+Change the array nums such that the first k elements of nums contain the elements which are not equal to val. The remaining elements of nums are not important as well as the size of nums.
+Return k.
+
+Problem Explanation :
+1. Initialize k = 0 to store the count of elements not equal to val.
+2. Check each element in the array.
+3. If the element is not equal to val, store it at nums[k].
+4. Increase k by 1.
+5. Elements equal to val are skipped.
+6. Finally, return k.
+7. The first k elements contain all elements that are not equal to val.
