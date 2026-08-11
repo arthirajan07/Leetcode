@@ -243,4 +243,16 @@ Problem Explanation :
 5.If all brackets are matched correctly, return True.
 6.Otherwise, return False.
 -------------------------------------------------------------------------------------------
-# Day 17 - 
+# Day 17 - length of last word
+Problem Description :
+Given a string s consisting of words and spaces, return the length of the last word in the string.
+
+A word is a maximal substring consisting of non-space characters only.
+
+Problem Explanation :
+
+1. Get the input string s.
+2. Use split() to separate the string into words.
+3. Use [-1] to get the last word.
+4. Use len() to find the length of the last word.
+5. Return the length as the output.
