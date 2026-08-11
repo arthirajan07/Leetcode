@@ -256,3 +256,14 @@ Problem Explanation :
 3. Use [-1] to get the last word.
 4. Use len() to find the length of the last word.
 5. Return the length as the output.
+-------------------------------------------------------------------------------------------
+# Day 18 - Add Binary
+Problem Description :
+Given two binary strings a and b, return their sum as a binary string.
+Problem Explanation :
+1. Convert binary string into decimal using int(a,2)
+2. Convert binary string b into decimal using int(b, 2).
+3. Add both decimal numbers.
+4. Convert the result back into binary using bin().
+5. Use [2:] to remove the 0b prefix.
+6. Return the final binary string.
