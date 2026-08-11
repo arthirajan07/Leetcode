@@ -236,9 +236,9 @@ Open brackets must be closed in the correct order.
 Every close bracket has a corresponding open bracket of the same type.
  
 Problem Explanation :
->>Given a string containing (), {}, and [].
->>Check whether all brackets are properly matched.
->>Opening brackets must be closed by the same type.
->>Brackets must be closed in the correct order.
->>If all brackets are matched correctly, return True.
->>Otherwise, return False.
+1.Given a string containing (), {}, and [].
+2.Check whether all brackets are properly matched.
+3.Opening brackets must be closed by the same type.
+4.Brackets must be closed in the correct order.
+5.If all brackets are matched correctly, return True.
+6.Otherwise, return False.
