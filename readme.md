@@ -223,4 +223,22 @@ Algorithm :
 3. Skip duplicate values for `i`.
 4. Use two pointers to search for pairs whose sum equals `-nums[i]`.
 5. Add unique triplets to the result and return them.
+--------------------------------------------------------------------------------------------
 
+# Day 16 - Valid Parenthesis
+Problem Description :
+Given a string s containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.
+
+An input string is valid if:
+
+Open brackets must be closed by the same type of brackets.
+Open brackets must be closed in the correct order.
+Every close bracket has a corresponding open bracket of the same type.
+ 
+Problem Explanation :
+>>Given a string containing (), {}, and [].
+>>Check whether all brackets are properly matched.
+>>Opening brackets must be closed by the same type.
+>>Brackets must be closed in the correct order.
+>>If all brackets are matched correctly, return True.
+>>Otherwise, return False.
