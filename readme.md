@@ -285,3 +285,23 @@ Problem Explanation :
 5. Elements equal to val are skipped.
 6. Finally, return k.
 7. The first k elements contain all elements that are not equal to val.
+-------------------------------------------------------------------------------------------
+# Day 20 - 3Sum Closest
+Problem Description :
+Given an integer array nums of length n and an integer target, find three integers at distinct indices in nums such that the sum is closest to target.
+
+Return the sum of the three integers.
+
+You may assume that each input would have exactly one solution.
+
+Problem Explanation :
+1. First, sort the array.
+2. Choose one element using i.
+3. Use two pointers: left and right.
+4. Calculate the sum of three elements.
+5. Compare the sum with target.
+6. If the sum is closer, update closest.
+7. If sum is smaller than target, move left forward.
+8. If sum is greater than target, move right backward.
+9. If sum equals target, return it immediately.
+10. Finally, return the closest sum.
