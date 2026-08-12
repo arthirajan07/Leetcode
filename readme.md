@@ -305,3 +305,14 @@ Problem Explanation :
 8. If sum is greater than target, move right backward.
 9. If sum equals target, return it immediately.
 10. Finally, return the closest sum.
+----------------------------------------------------------------------------------------------------
+# Day 21 - Find the index of the first occurence in a string
+Problem Description :
+Given two strings needle and haystack, return the index of the first occurrence of needle in haystack, or -1 if needle is not part of haystack.
+
+Problem Explanation :
+1. haystack – The main string in which we search.
+2. needle – The string we want to find.
+3. find() searches for the first occurrence of needle.
+4. If found, it returns the index of the first occurrence.
+5. If not found, it returns -1.
