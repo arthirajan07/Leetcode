@@ -362,3 +362,15 @@ Problem Explanation :
 2. Copy all elements of nums2 into the empty spaces of nums1.
 3.  Use sort() to arrange everything in ascending order.
 4. The final result is stored directly in nums1.
+---------------------------------------------------------------------------------------------------
+# Day 25 - Plus one
+Problem Description :
+You are given a large integer represented as an integer array digits, where each digits[i] is the ith digit of the integer. The digits are ordered from most significant to least significant in left-to-right order. The large integer does not contain any leading 0's.
+
+Increment the large integer by one and return the resulting array of digits.
+Problem Explanation :
+1. Given a number as an array of digits.
+2. Add 1 to the number.
+3. If the last digit is not 9, increase it by 1.
+4. If it is 9, handle the carry.
+5. Return the result as an array.
