@@ -316,3 +316,20 @@ Problem Explanation :
 3. find() searches for the first occurrence of needle.
 4. If found, it returns the index of the first occurrence.
 5. If not found, it returns -1.
+---------------------------------------------------------------------------------------------------
+# Day 22 - Merge two sorted list
+Problem Description :
+You are given the heads of two sorted linked lists list1 and list2.
+
+Merge the two lists into one sorted list. The list should be made by splicing together the nodes of the first two lists.
+
+Return the head of the merged linked list.
+
+Problem Explanation :
+
+1. Given two **sorted linked lists**.
+2. Merge both lists into **one sorted linked list**.
+3. Compare the values of both lists.
+4. Add the **smaller value** to the merged list.
+5. Continue until all nodes are added.
+6. Return the **head of the merged list**.
