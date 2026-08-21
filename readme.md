@@ -348,3 +348,17 @@ Problem Explanation:
 4. If target is bigger, search the right side.
 5. If target is smaller, search the left side.
 6. If target is not found, left gives the correct insertion position.
+---------------------------------------------------------------------------------------------------
+# Day 24 - Merge sorted array
+Problem Description :
+You are given two integer arrays nums1 and nums2, sorted in non-decreasing order, and two integers m and n, representing the number of elements in nums1 and nums2 respectively.
+
+Merge nums1 and nums2 into a single array sorted in non-decreasing order.
+
+The final sorted array should not be returned by the function, but instead be stored inside the array nums1. To accommodate this, nums1 has a length of m + n, where the first m elements denote the elements that should be merged, and the last n elements are set to 0 and should be ignored. nums2 has a length of n.
+
+Problem Explanation :
+1. nums1 already has extra space for nums2.
+2. Copy all elements of nums2 into the empty spaces of nums1.
+3.  Use sort() to arrange everything in ascending order.
+4. The final result is stored directly in nums1.
