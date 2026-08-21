@@ -333,3 +333,18 @@ Problem Explanation :
 4. Add the **smaller value** to the merged list.
 5. Continue until all nodes are added.
 6. Return the **head of the merged list**.
+---------------------------------------------------------------------------------------------------
+
+# Day 23 - Search Insert Position
+Problem Description :
+Given a sorted array of distinct integers and a target value, return the index if the target is found. If not, return the index where it would be if it were inserted in order.
+
+You must write an algorithm with O(log n) runtime complexity.
+
+Problem Explanation:
+1. Use Binary Search.
+2. Find the middle element.
+3. If target == nums[mid], return mid.
+4. If target is bigger, search the right side.
+5. If target is smaller, search the left side.
+6. If target is not found, left gives the correct insertion position.
