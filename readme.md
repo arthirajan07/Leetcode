@@ -390,3 +390,17 @@ Problem Explanation:
 5.  Maintain the **original sorted order**.
 6. Return the number of unique elements as **`k`**.
 7.  The first `k` elements should contain the unique values.
+---------------------------------------------------------------------------------------------------
+# Day 27 - Same Tree
+Problem Description :
+Given the roots of two binary trees p and q, write a function to check if they are the same or not.
+
+Two binary trees are considered the same if they are structurally identical, and the nodes have the same value.
+Problem Explanation :
+1. We are given the roots of two binary trees, p and q.
+2. We need to check whether both trees are exactly the same.
+3. Two trees are the same when:
+4. Their structure is identical.
+5. Corresponding nodes have the same values.
+6. If both trees are the same, return True.
+7. Otherwise, return False.
