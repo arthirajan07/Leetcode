@@ -404,3 +404,16 @@ Problem Explanation :
 5. Corresponding nodes have the same values.
 6. If both trees are the same, return True.
 7. Otherwise, return False.
+---------------------------------------------------------------------------------------------------
+# Day 28 - Remove duplicates from sorted list
+Problem Description :
+Given the head of a sorted linked list, delete all duplicates such that each element appears only once. Return the linked list sorted as well.
+Problem Explanation :
+1. The linked list is already **sorted**.
+2. So, duplicate values will always be **next to each other**.
+3. Start from the `head` node.
+4. Compare the current node with the next node.
+5. If both values are same, **remove the duplicate node**.
+6. If values are different, move to the next node.
+7. Continue until the end of the list.
+8. Return the updated linked list.
