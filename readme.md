@@ -374,3 +374,19 @@ Problem Explanation :
 3. If the last digit is not 9, increase it by 1.
 4. If it is 9, handle the carry.
 5. Return the result as an array.
+---------------------------------------------------------------------------------------------------
+# Day 26 - Remove Duplicates from sorted array
+Problem Description:
+Given an integer array nums sorted in non-decreasing order, remove the duplicates in-place such that each unique element appears only once. The relative order of the elements should be kept the same.
+
+Consider the number of unique elements in nums to be k​​​​​​​​​​​​​​. After removing duplicates, return the number of unique elements k.
+
+The first k elements of nums should contain the unique numbers in sorted order. The remaining elements beyond index k - 1 can be ignored.
+Problem Explanation:
+1. Given a **sorted integer array**.
+2. The array may contain **duplicate elements**.
+3.  Remove duplicates **in-place**.
+4.  Each unique element should appear **only once**.
+5.  Maintain the **original sorted order**.
+6. Return the number of unique elements as **`k`**.
+7.  The first `k` elements should contain the unique values.
