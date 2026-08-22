@@ -417,3 +417,19 @@ Problem Explanation :
 6. If values are different, move to the next node.
 7. Continue until the end of the list.
 8. Return the updated linked list.
+---------------------------------------------------------------------------------------------------
+# Day 29 - Symmetric Tree
+Problem Description :
+Given the root of a binary tree, check whether it is a mirror of itself (i.e., symmetric around its center).
+Problem Explanation:
+1. We are given the root of a binary tree
+2.  We need to check whether the tree is symmetric around its center.
+3.  A tree is symmetric if its left and right subtrees are mirror images
+4.  Compare the left node of one subtree with the right node of the other.
+5.  Their values must be equal.
+6.  Recursively compare:
+
+  * Left of left subtree ↔ Right of right subtree.
+  * Right of left subtree ↔ Left of right subtree.
+7.  If all corresponding nodes match, return True
+8.  Otherwise, return False.
