@@ -433,3 +433,16 @@ Problem Explanation:
   * Right of left subtree ↔ Left of right subtree.
 7.  If all corresponding nodes match, return True
 8.  Otherwise, return False.
+---------------------------------------------------------------------------------------------------
+# Day  30 - Binary Tree Inorder Traversal
+Problem Description :
+Given the root of a binary tree, return the inorder traversal of its nodes' values.
+Problem Explanation:
+1. We are given the root of a binary tree.
+2. We need to return the nodes in inorder traversal.
+3. Inorder follows this order:
+4. Left → Root → Right
+5. First, visit the left subtree.
+6. Then, visit the root node.
+7. Finally, visit the right subtree.
+8. Continue until all nodes are visited.
