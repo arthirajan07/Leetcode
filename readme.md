@@ -446,3 +446,16 @@ Problem Explanation:
 6. Then, visit the root node.
 7. Finally, visit the right subtree.
 8. Continue until all nodes are visited.
+---------------------------------------------------------------------------------------------------
+# Day 31 - Convert Sorted array to Binary search Tree
+Problem description :
+Given an integer array nums where the elements are sorted in ascending order, convert it to a height-balanced binary search tree.
+Algorithm:
+1. Start.
+2. Check whether the array is empty. If empty, return None.
+3. Find the middle element of the array.
+4. Create a root node using the middle element.
+5. Recursively create the left subtree using the left half of the array.
+6. Recursively create the right subtree using the right half of the array.
+7. Return the root node.
+8. Stop.
