@@ -459,3 +459,20 @@ Algorithm:
 6. Recursively create the right subtree using the right half of the array.
 7. Return the root node.
 8. Stop.
+---------------------------------------------------------------------------------------------------
+# Leetcode(118) - Pascal's Triangle
+Problem description:
+You are given an integer numRows.
+Return the first numRows of Pascal's triangle.
+Algorithm:
+### **Algorithm – Pascal's Triangle (LeetCode 118)**
+
+1. Start.
+2. Create an empty list called `result`.
+3. Repeat the loop for the given number of rows.
+4. Create a row with all elements initialized to 1.
+5. Use another loop to calculate the middle elements.
+6. Add the two numbers from the previous row to get the middle element.
+7. Append the current row to the result list.
+8. Return the result list.
+9. Stop.
