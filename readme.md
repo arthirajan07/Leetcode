@@ -476,3 +476,13 @@ Algorithm:
 7. Append the current row to the result list.
 8. Return the result list.
 9. Stop.
+---------------------------------------------------------------------------------------------------
+# Leetcode(104) - Maximum Depth of Binary Tree
+Problem Description:
+Given the root of a binary tree, return its maximum depth.
+A binary tree's maximum depth is the number of nodes along the longest path from the root node down to the farthest leaf node.
+Algorithm:
+1. Check whether the root is empty,if empty return 0
+2. Calculate the maximum depth of left root and right root
+3. Add 1 to the max depth of left and right roots
+4. Return the result.
