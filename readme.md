@@ -486,3 +486,13 @@ Algorithm:
 2. Calculate the maximum depth of left root and right root
 3. Add 1 to the max depth of left and right roots
 4. Return the result.
+---------------------------------------------------------------------------------------------------
+# Leetcode(110) - Balanced Bonary Tree
+Problem Description:
+Given a binary tree, determine if it is height-balanced.
+Algorithm:
+1. Check whether the root is empty,if empty return True.
+2. Find the height of left and right trees.
+3. Calculate the difference between the two trees, if it is greater than 1 , return False.
+4. Check both the subtrees
+5. If balanced, return True
