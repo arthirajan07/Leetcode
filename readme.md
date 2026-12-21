@@ -496,3 +496,14 @@ Algorithm:
 3. Calculate the difference between the two trees, if it is greater than 1 , return False.
 4. Check both the subtrees
 5. If balanced, return True
+---------------------------------------------------------------------------------------------------
+# Leetcode(111) - Minimum Depth of Binary Tree
+Problem Description:
+Given a binary tree, find its minimum depth.
+Algorithm:
+1. Check whether the root is empty , if empty return 0.
+2. If left child is empty , calculate right child.
+3. If right child is empty , calculate left child.
+4. calculate the both subtrees.
+5. Add 1 for the current root node.
+6. Return the result.
